@@ -3,7 +3,6 @@
 This guide explains how to deploy and run the image repurposing pipeline on the Cineca Leonardo cluster.
 
 ## 1. Prerequisites
-- **VPN**: Ensure you are connected to the Cineca VPN.
 - **SSH Config**: Ensure you have SSH access to `login.leonardo.cineca.it`.
 
 ## 2. Directory Structure on Cluster

@@ -1,19 +1,13 @@
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
+
+# Virtual environment
 venv/
+
+# env
 .env
 
 # Project specific
-temp_in/
-output_ready/
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
+downloads/
+output/
+assets/
