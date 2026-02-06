@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Project specific
+temp_in/
+output_ready/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

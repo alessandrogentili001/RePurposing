@@ -1,0 +1,31 @@
+# insta downloader 
+instaloader
+
+# ocr 
+easyocr
+
+# image processing
+opencv-python-headless
+
+# classics 
+pandas
+numpy
+
+# ai 
+openai
+python-dotenv
+sentencepiece
+protobuf
+
+# try the simple LaMa inpainting first
+# SOTA Pipeline Dependencies
+scipy
+torch
+torchvision
+transformers
+diffusers
+accelerate
+safetensors
+sentencepiece
+simple-lama-inpainting
+# SDXL is too hallucinogenic for simple text removal. LaMa is better.
